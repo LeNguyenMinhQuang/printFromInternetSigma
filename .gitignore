@@ -1,0 +1,12 @@
+# ----------------------------
+# PrintApp ignores
+# ----------------------------
+PrintApp/backup/
+PrintApp/bin/
+PrintApp/obj/
+
+# ----------------------------
+# PrintService ignores
+# ----------------------------
+PrintService/node_modules/
+PrintService/zpl-logs/
